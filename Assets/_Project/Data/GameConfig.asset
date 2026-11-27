@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fed350683577584cac1c654a9c16dcd, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Assembly-CSharp::FleshToFuel.Data.GameConfigSO
+  wallMaxHP: 100
+  initialScrap: 10
+  initialBattery: 20
+  maxBattery: 50
+  escapeTargetEnergy: 100
+  maxSurvivors: 4
+  initialSurvivors: 1
+  playerMoveSpeed: 7.5
+  pickupRadius: 2.5
+  carryHoldTime: 0.5
+  buildHoldTime: 0.8
+  depositHoldTime: 0.4
+  grindHoldTime: 1.5
+  waveStartHoldTime: 1.5
+  baseWaveZombies: 5
+  zombiesPerWave: 4
+  spawnInterval: 0.45
